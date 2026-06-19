@@ -1,0 +1,30 @@
+node_modules/
+dist/
+build/
+out/
+.next/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+
+# testing
+/coverage
+
+# typescript / next
+*.tsbuildinfo
+next-env.d.ts
+
+# vercel
+.vercel
+
+# secrets (public repo — never commit, keep *.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credential*
